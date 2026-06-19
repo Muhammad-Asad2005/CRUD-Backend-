@@ -1,0 +1,8 @@
+/node_modules
+.env
+
+# bodyparser
+# express
+# .env
+# mongoose
+# nodemon
